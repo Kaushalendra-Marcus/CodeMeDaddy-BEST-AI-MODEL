@@ -1,0 +1,5 @@
+train: #path to training folder(s)
+val: #path to validation folder(s)
+test: 'C:\Users\yashr\Downloads\Hackathon2_scripts\Hackathon2_scripts\test3'
+nc: 7
+names: ['OxygenTank', 'NitrogenTank', 'FirstAidBox', 'FireAlarm', 'SafetySwitchPanel', 'EmergencyPhone', 'FireExtinguisher']                                         
